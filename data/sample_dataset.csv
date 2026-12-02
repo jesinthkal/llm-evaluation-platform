@@ -1,0 +1,12 @@
+
+question,reference_answer,context
+"What is artificial intelligence?","Artificial intelligence enables machines to perform tasks that typically require human intelligence.","Artificial intelligence is a field of computer science focused on creating systems capable of tasks that normally require human intelligence."
+"What is machine learning?","Machine learning enables systems to learn patterns from data without being explicitly programmed for every task.","Machine learning is a subset of artificial intelligence that allows computers to learn patterns from data."
+"What is RAG?","Retrieval-Augmented Generation combines information retrieval with language model generation to produce context-grounded answers.","RAG retrieves relevant information from external sources and supplies it to a language model for answer generation."
+"What is FAISS?","FAISS is a library for efficient similarity search and clustering of dense vectors.","FAISS stands for Facebook AI Similarity Search and supports efficient similarity search and clustering of dense vectors."
+"What is an embedding?","An embedding is a numerical vector representation of data that captures meaningful relationships.","Embeddings represent text and other data as numerical vectors that capture semantic or structural relationships."
+"What is overfitting?","Overfitting occurs when a model learns training data too closely and performs poorly on unseen data.","A model that memorizes training patterns and noise may fail to generalize to unseen examples. This is called overfitting."
+"What is supervised learning?","Supervised learning trains models using labeled input and output examples.","Supervised learning uses labeled training data to learn a mapping from inputs to target outputs."
+"What is a hallucination in an LLM?","An LLM hallucination is generated information that is false or unsupported by available evidence.","Language models can generate plausible statements that are factually incorrect or unsupported by the supplied evidence."
+"What is the capital of France?","Paris is the capital of France.","France is a European country whose capital city is Paris."
+"What is the purpose of an API?","An API allows software applications to communicate through defined interfaces.","An application programming interface defines methods and rules through which software components communicate."
